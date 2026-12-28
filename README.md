@@ -158,36 +158,6 @@ drwxr-xr-x  1 dinesh  playstore   [LIVE]  03_Link_to_QR_Converter/
   2027+ ─▶ Full-stack AI/ML + Mobile integration & open-source leadership
 ```
 
----
-
-<!-- ======================================================================= -->
-<!-- 07. PINNED PAYLOADS (FEATURED REPOSITORIES)                             -->
-<!-- ======================================================================= -->
-### `> ./pinned_payloads.sh`
-
-<p align="center">
-  <a href="https://github.com/YOUR_GITHUB_USERNAME/REPO_NAME_1">
-    <img src="https://github-readme-stats.vercel.app/api/pin/?username=YOUR_GITHUB_USERNAME&repo=REPO_NAME_1&bg_color=0D1117&title_color=00FF41&text_color=C9D1D9&icon_color=00FF41&border_color=00FF41" alt="Pinned Repo 1" />
-  </a>
-  <a href="https://github.com/YOUR_GITHUB_USERNAME/REPO_NAME_2">
-    <img src="https://github-readme-stats.vercel.app/api/pin/?username=YOUR_GITHUB_USERNAME&repo=REPO_NAME_2&bg_color=0D1117&title_color=00FF41&text_color=C9D1D9&icon_color=00FF41&border_color=00FF41" alt="Pinned Repo 2" />
-  </a>
-</p>
-
----
-
-<!-- ======================================================================= -->
-<!-- 08. GITHUB TROPHIES                                                     -->
-<!-- ======================================================================= -->
-### `> ./fetch_trophies.sh`
-
-<p align="center">
-  <a href="https://github.com/ryo-ma/github-profile-trophy">
-    <img src="https://github-profile-trophy.vercel.app/?username=YOUR_GITHUB_USERNAME&theme=matrix&no-frame=false&no-bg=true&margin-w=6&row=1&column=6" alt="GitHub Trophies" />
-  </a>
-</p>
-
----
 
 <!-- ======================================================================= -->
 <!-- 09. LIVE SYSTEM TELEMETRY (STATS, STREAK, GRAPH & SNAKE)                -->
