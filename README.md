@@ -162,7 +162,7 @@ drwxr-xr-x  1 dinesh  playstore   [LIVE]  03_Link_to_QR_Converter/
 <!-- ======================================================================= -->
 <!-- 09. LIVE SYSTEM TELEMETRY (STATS, STREAK, GRAPH & SNAKE)                -->
 <!-- ======================================================================= -->
-### `> ./fetch_telemetry.sh --user YOUR_GITHUB_USERNAME`
+### `> ./fetch_telemetry.sh --user dinu006`
 
 
 <p align="center">
